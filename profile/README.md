@@ -1,184 +1,105 @@
 <div align="center">
 
 # 🏥 COSAM Copiapó
+
 ### Centro Comunitario de Salud Mental
 
-Desarrollo de soluciones tecnológicas para fortalecer la atención de salud mental en la red pública de salud de Chile.
+Desarrollo y mantención de soluciones tecnológicas orientadas al fortalecimiento de la gestión institucional y al apoyo de los procesos internos del establecimiento.
 
 ![Estado](https://img.shields.io/badge/Estado-Activo-success)
 ![Sector](https://img.shields.io/badge/Sector-Salud%20Pública-blue)
 ![País](https://img.shields.io/badge/País-Chile-red)
-![Licencia](https://img.shields.io/badge/Licencia-Según%20Proyecto-lightgrey)
-![Seguridad](https://img.shields.io/badge/Seguridad-Prioritaria-brightgreen)
 
 ---
 
-### Innovación • Seguridad • Servicio Público • Salud Mental
+### Tecnología • Seguridad • Gestión • Servicio Público
 
 </div>
 
-## 📋 Sobre Nosotros
+---
 
-La organización **COSAM Copiapó** reúne los proyectos tecnológicos desarrollados para apoyar la gestión clínica, administrativa y operativa del establecimiento.
+## 📋 Sobre la Organización
 
-Nuestro objetivo es impulsar la transformación digital mediante herramientas seguras, eficientes y orientadas a mejorar la atención de las personas usuarias de la red de salud mental.
+La organización **COSAM Copiapó** reúne los proyectos tecnológicos, herramientas de apoyo, documentación técnica e iniciativas de mejora continua desarrolladas para respaldar las funciones operativas y administrativas del establecimiento.
+
+Su propósito es centralizar el desarrollo, mantención y documentación de soluciones tecnológicas que contribuyan a la eficiencia de los procesos institucionales y al fortalecimiento de la transformación digital en el ámbito de la salud pública.
 
 ---
 
-## 🎯 Nuestra Misión
+## 🎯 Misión
 
-Desarrollar soluciones tecnológicas que contribuyan al fortalecimiento de la atención en salud mental, optimizando procesos institucionales, mejorando la gestión de la información y facilitando la toma de decisiones.
+Promover el desarrollo e implementación de soluciones tecnológicas seguras, eficientes y sostenibles que apoyen la gestión institucional, faciliten la continuidad operativa de los servicios y contribuyan a la mejora continua de los procesos internos.
 
 ---
 
 ## 🏛️ Marco Institucional
 
-Esta organización forma parte de iniciativas de modernización y desarrollo tecnológico alineadas con los lineamientos del:
+Los proyectos contenidos en esta organización se desarrollan en concordancia con los lineamientos institucionales y las necesidades operativas del:
 
-- Ministerio de Salud de Chile (MINSAL)
-- Servicio de Salud Atacama
-- Centro Comunitario de Salud Mental (COSAM) Copiapó
-
----
-
-## 🚀 Áreas de Desarrollo
-
-<table>
-<tr>
-<td width="50%">
-
-### 💻 Desarrollo de Software
-
-- Sistemas de gestión clínica
-- Aplicaciones web
-- Aplicaciones móviles
-- Portales institucionales
-- APIs e integraciones
-
-</td>
-<td width="50%">
-
-### ⚙️ Infraestructura y Soporte
-
-- Automatización de procesos
-- Monitoreo de sistemas
-- Gestión de redes
-- Seguridad informática
-- Administración de servidores
-
-</td>
-</tr>
-</table>
-
----
-
-## 📦 Proyectos Destacados
-
-> Los proyectos listados son referenciales y pueden variar según las necesidades institucionales.
-
-| Proyecto | Descripción | Estado |
-|-----------|------------|---------|
-| 🏥 Sistema de Gestión Clínica | Apoyo a procesos asistenciales | 🟢 Activo |
-| 🚨 Sistema de Alertas y Notificaciones | Gestión de eventos y alertas institucionales | 🟢 Activo |
-| 📊 Plataforma de Reportabilidad | Indicadores y análisis de gestión | 🟡 Desarrollo |
-| 🔐 Gestión de Accesos | Control y administración de usuarios | 🟢 Activo |
-| 📱 Aplicaciones de Apoyo Clínico | Herramientas complementarias para atención | 🟡 Desarrollo |
+* Ministerio de Salud de Chile (MINSAL)
+* Servicio de Salud Atacama
+* Centro Comunitario de Salud Mental (COSAM) Copiapó
 
 ---
 
 ## 📈 Principios de Desarrollo
 
-Nuestros proyectos se construyen bajo los siguientes pilares:
-
 ### 🔒 Seguridad
 
-Protección de la información institucional y cumplimiento de buenas prácticas de ciberseguridad.
+Protección de la información institucional mediante la aplicación de buenas prácticas de seguridad y control de accesos.
 
 ### 📚 Documentación
 
-Mantención de documentación técnica y funcional actualizada.
+Mantención de documentación técnica y funcional que facilite la continuidad y sostenibilidad de los proyectos.
 
 ### 🛠️ Calidad
 
-Uso de estándares modernos de desarrollo y revisión de código.
+Desarrollo de soluciones confiables, mantenibles y alineadas con los requerimientos institucionales.
 
 ### 📊 Trazabilidad
 
-Seguimiento de cambios mediante control de versiones y gestión de incidencias.
+Registro y seguimiento de cambios mediante herramientas de control de versiones y procedimientos documentados.
 
-### ♿ Accesibilidad
+### 🔄 Mejora Continua
 
-Diseño orientado a facilitar el acceso y uso de las plataformas.
+Evaluación permanente de procesos y tecnologías para fortalecer la eficiencia operativa del establecimiento.
 
 ---
 
 ## 🔐 Seguridad de la Información
 
-Todos los desarrollos deben considerar:
+Los proyectos desarrollados en esta organización consideran principios fundamentales de seguridad de la información, incluyendo:
 
-- Protección de datos personales.
-- Gestión segura de credenciales.
-- Principio de mínimo privilegio.
-- Registro y auditoría de actividades.
-- Cumplimiento normativo vigente.
-- Buenas prácticas de desarrollo seguro.
-
----
-
-## 📂 Estructura General de Repositorios
-
-```text
-📁 aplicaciones-web
-📁 aplicaciones-moviles
-📁 infraestructura
-📁 automatizaciones
-📁 integraciones
-📁 documentacion
-📁 herramientas-internas
-```
+* Protección de datos e información institucional.
+* Gestión segura de accesos y credenciales.
+* Control y trazabilidad de cambios.
+* Registro y auditoría de actividades.
+* Aplicación de buenas prácticas de desarrollo seguro.
+* Cumplimiento de normativas y lineamientos institucionales vigentes.
 
 ---
 
-## 🤝 Contribuciones
+## 📂 Repositorios
 
-Las contribuciones deben seguir los lineamientos definidos por los responsables de cada proyecto.
+Esta organización alberga repositorios asociados a proyectos tecnológicos, documentación técnica, herramientas de apoyo e iniciativas de automatización desarrolladas para uso institucional.
 
-Se recomienda:
-
-1. Crear ramas de trabajo específicas.
-2. Mantener commits descriptivos.
-3. Documentar cambios relevantes.
-4. Realizar revisiones antes de fusionar código.
-5. Respetar estándares institucionales.
-
----
-
-## 📊 Estadísticas de la Organización
-
-<div align="center">
-
-![GitHub Org's stars](https://img.shields.io/github/stars?style=social)
-![GitHub followers](https://img.shields.io/github/followers?style=social)
-
-</div>
-
-> Las métricas y estadísticas dependen de la configuración pública de la organización y sus repositorios.
+La disponibilidad, acceso y visibilidad de cada repositorio se encuentran sujetos a los niveles de autorización y a los lineamientos definidos para cada proyecto.
 
 ---
 
 ## 📞 Contacto
 
-**COSAM Copiapó**  
+**Centro Comunitario de Salud Mental (COSAM) Copiapó**
 Región de Atacama, Chile
 
-Consultas relacionadas con los proyectos tecnológicos deberán canalizarse mediante los responsables designados por la institución.
+Las consultas relacionadas con los proyectos contenidos en esta organización deberán ser canalizadas a través de los responsables designados por la institución.
 
 ---
 
 <div align="center">
 
-### Construyendo tecnología para fortalecer la salud mental pública
+### Tecnología al servicio de la salud pública
 
-**COSAM Copiapó · Gobierno de Chile**
+**COSAM Copiapó · Región de Atacama · Chile**
 
 </div>
